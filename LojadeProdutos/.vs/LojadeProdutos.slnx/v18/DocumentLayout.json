@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\application\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\application\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\application\\interfaces\\iprodutoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\application\\interfaces\\iprodutoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\application\\dtos\\criarprodutodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\application\\dtos\\criarprodutodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\application\\dtos\\atualizarprodutodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\application\\dtos\\atualizarprodutodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\application\\services\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\application\\services\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\application\\interfaces\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\application\\interfaces\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\application\\dtos\\produtoresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\application\\dtos\\produtoresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\lojadeprodutos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\lojadeprodutos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\lojadeprodutos.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\lojadeprodutos.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|c:\\users\\isaac rocha\\documents\\desafio-fullstack-loja\\lojadeprodutos\\lojadeprodutos\\migrations\\20260211211010_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{331B3EA4-8BB9-01F2-AB2E-F25146C3F632}|LojadeProdutos\\LojadeProdutos.csproj|solutionrelative:lojadeprodutos\\migrations\\20260211211010_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Program.cs",
+              "RelativeDocumentMoniker": "LojadeProdutos\\Program.cs",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Program.cs",
+              "RelativeToolTip": "LojadeProdutos\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T19:44:30.228Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "LojadeProdutos\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "LojadeProdutos\\Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAUwEAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T21:04:07.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\Interfaces\\IProdutoRepository.cs",
+              "RelativeDocumentMoniker": "LojadeProdutos\\Application\\Interfaces\\IProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\Interfaces\\IProdutoRepository.cs",
+              "RelativeToolTip": "LojadeProdutos\\Application\\Interfaces\\IProdutoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T22:07:49.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\Services\\ProdutoService.cs",
+              "RelativeDocumentMoniker": "LojadeProdutos\\Application\\Services\\ProdutoService.cs",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\Services\\ProdutoService.cs",
+              "RelativeToolTip": "LojadeProdutos\\Application\\Services\\ProdutoService.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T20:45:17.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\Interfaces\\IProdutoService.cs",
+              "RelativeDocumentMoniker": "LojadeProdutos\\Application\\Interfaces\\IProdutoService.cs",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\Interfaces\\IProdutoService.cs",
+              "RelativeToolTip": "LojadeProdutos\\Application\\Interfaces\\IProdutoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T22:09:03.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\Services\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "LojadeProdutos\\Application\\Services\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\Services\\ProdutoRepository.cs",
+              "RelativeToolTip": "LojadeProdutos\\Application\\Services\\ProdutoRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T20:41:13.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "LojadeProdutos\\Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "LojadeProdutos\\Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T19:42:39.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AtualizarProdutoDto.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\DTOs\\AtualizarProdutoDto.cs",
+              "RelativeDocumentMoniker": "LojadeProdutos\\Application\\DTOs\\AtualizarProdutoDto.cs",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\DTOs\\AtualizarProdutoDto.cs",
+              "RelativeToolTip": "LojadeProdutos\\Application\\DTOs\\AtualizarProdutoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T21:35:57.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CriarProdutoDto.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\DTOs\\CriarProdutoDto.cs",
+              "RelativeDocumentMoniker": "LojadeProdutos\\Application\\DTOs\\CriarProdutoDto.cs",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\DTOs\\CriarProdutoDto.cs",
+              "RelativeToolTip": "LojadeProdutos\\Application\\DTOs\\CriarProdutoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T21:35:34.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Domain\\Entities\\Produto.cs",
+              "RelativeDocumentMoniker": "LojadeProdutos\\Domain\\Entities\\Produto.cs",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Domain\\Entities\\Produto.cs",
+              "RelativeToolTip": "LojadeProdutos\\Domain\\Entities\\Produto.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwDAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T21:53:03.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProdutoResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\DTOs\\ProdutoResponseDto.cs",
+              "RelativeDocumentMoniker": "LojadeProdutos\\Application\\DTOs\\ProdutoResponseDto.cs",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Application\\DTOs\\ProdutoResponseDto.cs",
+              "RelativeToolTip": "LojadeProdutos\\Application\\DTOs\\ProdutoResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T21:36:21.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LojadeProdutos.csproj",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\LojadeProdutos.csproj",
+              "RelativeDocumentMoniker": "LojadeProdutos\\LojadeProdutos.csproj",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\LojadeProdutos.csproj",
+              "RelativeToolTip": "LojadeProdutos\\LojadeProdutos.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-10T21:48:31.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260211211010_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Migrations\\20260211211010_InitialCreate.cs",
+              "RelativeDocumentMoniker": "LojadeProdutos\\Migrations\\20260211211010_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\Migrations\\20260211211010_InitialCreate.cs",
+              "RelativeToolTip": "LojadeProdutos\\Migrations\\20260211211010_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T21:10:10.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LojadeProdutos.http",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\LojadeProdutos.http",
+              "RelativeDocumentMoniker": "LojadeProdutos\\LojadeProdutos.http",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\LojadeProdutos.http",
+              "RelativeToolTip": "LojadeProdutos\\LojadeProdutos.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-02-11T22:09:24.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\appsettings.json",
+              "RelativeDocumentMoniker": "LojadeProdutos\\appsettings.json",
+              "ToolTip": "C:\\Users\\Isaac Rocha\\Documents\\desafio-fullstack-loja\\LojadeProdutos\\LojadeProdutos\\appsettings.json",
+              "RelativeToolTip": "LojadeProdutos\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-11T19:43:32.351Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

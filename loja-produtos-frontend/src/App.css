@@ -1,0 +1,26 @@
+/* src/index.css */
+:root {
+  /* Paleta do PDF - Cores Principais */
+  --color-primary: #3B82F6;
+  --color-bg: #F9FAFB;
+  --color-card: #FFFFFF;
+  --color-border: #E5E7EB;
+  
+  /* Textos */
+  --text-primary: #1F2937;
+  --text-secondary: #6B7280;
+
+  /* Status */
+  --status-success-bg: #D1FAE5;
+  --status-success-text: #065F46;
+  --status-warning-bg: #FEF3C7;
+  --status-warning-text: #92400E;
+  --status-danger-bg: #FEE2E2;
+  --status-danger-text: #991B1B;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif; /* Importe a fonte Inter no index.html */
+}

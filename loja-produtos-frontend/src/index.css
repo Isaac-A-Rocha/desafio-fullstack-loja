@@ -1,0 +1,41 @@
+:root {
+  /* Paleta Principal - Tema Claro */
+  --primary: #3B82F6;
+  --bg-color: #F9FAFB;     /* Alterado de --background para --bg-color */
+  --card-bg: #FFFFFF;      /* Alterado de --bg-card para --card-bg */
+  --nav-bg: #2c3e50;       /* Adicionado para a Navbar no modo claro */
+  --border-color: #E5E7EB; /* Alterado de --border para --border-color */
+  --text-primary: #1F2937;
+  --text-secondary: #6B7280;
+
+  /* Estados de Estoque */
+  --success-bg: #D1FAE5;
+  --success-text: #065F46;
+  --warning-bg: #FEF3C7;
+  --warning-text: #92400E;
+  --danger-bg: #FEE2E2;
+  --danger-text: #991B1B;
+  
+  --gray-light: #F3F4F6;
+}
+
+[data-theme='dark'] {
+  /* Tema Escuro - Mantendo os mesmos nomes do :root */
+  --bg-color: #1a1a1a;
+  --card-bg: #2d2d2d;
+  --nav-bg: #000000;
+  --border-color: #404040;
+  --text-primary: #f0f0f0;
+  --text-secondary: #b0b0b0;
+  
+  /* Ajuste opcional para cores de estado no dark mode para não "estourar" */
+  --danger-bg: #4c1d1d; 
+}
+
+body {
+  background-color: var(--bg-color); /* Agora usa a variável correta */
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  transition: background-color 0.3s, color 0.3s;
+}

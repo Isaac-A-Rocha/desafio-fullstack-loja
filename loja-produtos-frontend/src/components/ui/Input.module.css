@@ -1,0 +1,18 @@
+.wrapper { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.label { font-size: 14px; font-weight: 600; color: var(--text-primary); }
+
+.input {
+  padding: 12px;
+  /* Troca: usa a variável de borda e o fundo do card */
+  border: 1px solid var(--border-color);
+  background-color: var(--card-bg);
+  color: var(--text-primary);
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input:focus { border-color: var(--primary); }
+.inputError { border-color: var(--danger-text); }
+.errorMessage { color: var(--danger-text); font-size: 12px; }
